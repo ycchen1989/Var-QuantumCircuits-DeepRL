@@ -1,3 +1,5 @@
+
+
 # Variational-Quantum-Circuits-DeepReinforcementLearning
 
 
@@ -19,7 +21,7 @@ with pip/conda install
 
 ```
 pennylane
-pytorch
+torch
 matplotlib
 qiskit
 gym
